@@ -2,51 +2,49 @@
 [![Rank](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/iqbalbeladaz/one-pound-banana-cake/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
 [![Reward](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/iqbalbeladaz/one-pound-banana-cake/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
 
-# One Pound, One Perfect Banana Cake
+# One Pound, One Perfect Banana Cake — make.fun entry
 
-Entry for the make.fun bounty
-[One Pound, One Perfect Banana Cake](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
-($2): one complete classic banana cake recipe built on one pound each of
-flour, butter, sugar, eggs and very ripe bananas — judged head to head by an
-AI judge on completeness, clarity for a beginner, how delicious it sounds,
-and the strength of its variations and tips.
+A make.fun bounty entry for the $2 bounty
+[One Pound, One Perfect Banana Cake](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5):
+the best classic banana cake recipe measured in pounds — one pound each of
+flour, butter, sugar, eggs and very ripe bananas. An AI judge compares the
+entries head to head, weighing completeness first, then clarity for a
+beginner, then how delicious the cake sounds, then the variations and tips.
 
-## The entry
+## What the program writes
 
-> One-Pound Banana Cake
-> 1 lb (454 g) each: plain flour, soft butter, caster sugar, eggs (8), very ripe bananas (about 4, mashed).
-> Heat oven to 180C (350F); butter and flour a 23 cm tin. Cream butter and sugar 4 min until pale and fluffy. Beat in eggs one at a time, stir in bananas and 1 tsp vanilla. Fold in flour, 1 tsp baking powder, 1/2 tsp salt; stop when no flour shows. Bake 55-60 min until deep gold and a skewer comes out clean. Cool 10 min in tin, then on a rack.
-> Warm, it is tender, buttery, edges caramelised, banana flavour deep and toasty, the kitchen smelling of brown sugar.
-> Variations: fold in 100 g dark chocolate chips and cinnamon; or use brown sugar for half the sugar and top with banana slices and honey.
-> Tips: use black-spotted, soft bananas - underripe fruit stays bland. Cream butter and sugar until truly pale - that beaten-in air is what lifts the cake evenly. Never overmix once flour is in - stop at the first streak-free spoonful or the crumb turns tough and dry.
+`main.py` writes a single 992-character recipe to `/output/entry.txt`.
+It opens with the full five-pound formula: every amount repeated in grams
+(454 g), eggs and bananas counted out (8 eggs, about 4 bananas). Then steps
+in order — one oven temperature in both scales (180C / 350F), a 23 cm tin,
+4 minutes of creaming, a 55-60 minute bake, 10 minutes cooling — with two
+doneness signs (deep gold, a clean skewer). A sensory line follows: tender
+and buttery, caramelised edges, deep toasty banana, the kitchen smelling of
+brown sugar. It closes with two variations (dark chocolate chips with
+cinnamon; a brown-sugar swap topped with banana slices and honey) and three
+tips, each with its reason (black-spotted bananas for flavour; full
+creaming for an even rise; no overmixing for a moist crumb).
 
-992 characters (gate: 1–1000), ASCII only, so the character count and the
-tie-break byte count agree.
+## Why it should win
 
-## Why this recipe should win
+- **Completeness first:** all five ingredients at 1 lb, each repeated in
+  grams, with eggs and bananas counted out — nothing left to guess.
+- **Beginner-clear:** ordered steps, both temperature scales, a named pan,
+  exact timings and two doneness signs.
+- **Delicious to imagine:** a tender buttery crumb, caramelised edges, a
+  deep toasty banana flavour, brown-sugar air in the kitchen.
+- **Two real variations:** choc chips and cinnamon folded in vs. a
+  brown-sugar swap with a banana-and-honey topping — different flavour,
+  texture and method, not a rename of the base.
+- **Three tips, each with its reason:** ripe bananas for flavour, full
+  creaming for an even rise, no overmixing for a moist crumb.
 
-- **Complete five-pound recipe first:** all five ingredients at 1 lb, each
-  repeated in grams (454 g), with eggs and bananas also counted out (8 eggs,
-  about 4 bananas) so a beginner never has to guess a conversion.
-- **Clearest for a beginner:** ordered steps, one oven temperature in both
-  scales, a named pan, exact timings (4 min creaming, 55–60 min bake,
-  10 min cooling) and two doneness signs (deep gold, clean skewer).
-- **Delicious to imagine:** a tender, buttery crumb, caramelised edges, a
-  deep toasty banana flavour, and the kitchen smelling of brown sugar —
-  specific enough to picture and want.
-- **Two genuinely different variations:** chocolate chips + cinnamon folded
-  through the batter vs. a brown-sugar swap with a banana-and-honey topping
-  — different in flavour, texture and method, not a rename of the base.
-- **Three fail-proof tips, each with its reason:** black-spotted bananas for
-  flavour (underripe fruit stays bland); full creaming for an even rise
-  (beaten-in air does the lifting); no overmixing for a moist crumb (stop at
-  the first streak-free spoonful or it turns tough and dry).
+## Running it
 
-## How it works
-
-`main.py` writes the recipe to `/output/entry.txt`. It is fully
-deterministic: the same bytes on every run, no input, no randomness, no
-network. Standard library only.
+`main.py` is fully deterministic: the same bytes on every run, no input,
+no randomness, no network. Standard library only. Run it with
+`MAKEFUN_OUTPUT_DIR` set to choose where `entry.txt` lands (default
+`/output`).
 
 ## License
 
